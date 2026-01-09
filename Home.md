@@ -1,1 +1,48 @@
-Welcome to the HERMES_Delta wiki!
+---
+title: 'HERMES_Δ Wiki '
+---
+The High-Elective Resolution Modelling Emission System version Delta (HERMES_Δ) is a Python-based, open source, parallel and stand-alone emission processing tool to make officially reported inventories fit for air quality and greenhouse gases modelling needs.
+
+#### Description
+
+HERMES_Δ is an open-access and Python-based modelling tool intended for the pre-processing of the Spanish officially reported emission inventories to support air quality and GHG modelling efforts. 
+The system combines the officially reported emission data with a large collection of detailed spatio-temporal proxies and speciation profiles to adapt them to the input modelling requirements. 
+HERMES_Δ gives the possibility to prepare emission inputs for multiple user-defined grids and chemical mechanisms, as well as a variety of mesoscale air quality and GHG modelling systems. 
+
+#### Availability
+
+HERMES_Δ is distributed free of charge under the licence XXXX (TODO: to be completed)
+
+#### Disclaimer
+
+Despite intensive work on the development and testing of HERMES_Δ , there may be some issues that may arise when external users start to execute it for different frameworks. 
+We will be happy if you provide us with feedback, and we will try to provide you maximum support within our limited time resources.
+
+#### How to cite
+
+xxxx to be completed
+
+#### Acknowledgements
+HERMES_Δ was developed as part of the [high-Resolution air Emissions Systems to suPport modellIng and monitoRing Efforts (RESPIRE) national project](https://respire.bsc.es/). 
+The project is part of the Recovery, Transformation and Resilience Plan (Plan de Recuperación, Transformación y Resiliencia, PRTyR) funded by the European Commission to repair the harm caused by the Covid-19 crisis.
+
+![RESPIRE logos](LogosRESPIRE.png)
+
+#### Contact persons
+
+Code developed by [Barcelona Supercomputing Centre](https://www.bsc.es/) (BSC-CNS).
+
+* [carles.tena@bsc.es](https://www.bsc.es/tena-carles) 
+* [marc.guevara@bsc.es](https://www.bsc.es/guevara-marc)
+* [paula.camps@bsc.es](https://www.bsc.es/camps-pla-paula)
+* [johanna.gehlen@bsc.es](https://www.bsc.es/gehlen-johanna)
+
+#### [How to install](HERMES_Delta_Installation_Makefile)
+
+#### [How to configure](HERMES_Delta_HowToConfigure)
+
+#### [Input files](HERMES_Delta_InputFiles)
+
+#### [Short examples](HERMES_Delta_ShortExamples)
+
+#### Change log (TODO: Add link)
