@@ -45,4 +45,4 @@ Code developed by [Barcelona Supercomputing Centre](https://www.bsc.es/) (BSC-CN
 
 #### [Short examples](HERMES_Delta_ShortExamples)
 
-#### Change log (TODO: Add link)
+#### [Change log](https://github.com/BSC-ES/HERMES_Delta/blob/production/CHANGELOG.rst)
