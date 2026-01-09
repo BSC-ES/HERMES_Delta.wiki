@@ -11,7 +11,8 @@ HERMES_Δ gives the possibility to prepare emission inputs for multiple user-def
 
 #### Availability
 
-HERMES_Δ is distributed free of charge under the licence XXXX (TODO: to be completed)
+HERMES_Δ is licensed under the **GNU General Public License (GPL) version 3**.
+See the `LICENSE` file for details.
 
 #### Disclaimer
 
