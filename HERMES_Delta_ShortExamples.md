@@ -58,12 +58,6 @@ To download the benchmark dataset:
 2. Download the compressed benchmark file (ZIP).
 3. Extract its contents to a working directory, for example:
 
-```bash
-mkdir -p /path/to/benchmarks
-cd /path/to/benchmarks
-unzip HERMES_Delta_Benchmark_*.zip -d HERMES_Delta_Benchmark
-```
-
 > **Note:** Keep the benchmark directory in a stable location. Running the benchmark only requires updating four paths in the configuration file.
 
 #### Benchmark data description
