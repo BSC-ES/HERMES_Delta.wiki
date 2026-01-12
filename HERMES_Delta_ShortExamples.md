@@ -121,6 +121,8 @@ As shown above, the downloaded data are organized into three main directories:
 
 Once the benchmark has been downloaded, the `.ini` configuration file must be updated before execution.
 
+`HERMES_Delta_Benchmark/input_dir/conf/HERMESv3_D_IP.ini`
+
 This only requires **uncommenting and editing** the paths from which input data are read and where outputs are written.
 
 The four parameters that must be reviewed are:
