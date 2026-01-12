@@ -31,16 +31,12 @@ source activate base
 
 ## 1. Clone Repository
 
-Clone the HERMES_Δ repository with its submodules:
-
-TODO: Change path
+Clone the HERMES_Δ repository:
 
 ```bash
 cd ${HERMES_DELTA_PROJECT_PATH}
-git clone --recurse-submodules https://earth.bsc.es/gitlab/nextgeneu/internal/PRTR_Accion_1.git HERMES_Delta
+git clone https://github.com/BSC-ES/HERMES_Delta.git HERMES_Delta
 ```
-
-The `--recurse-submodules` option ensures that all submodules are cloned along with the main repository.
 
 ## 2. Make Installation
 
