@@ -21,7 +21,8 @@ We will be happy if you provide us with feedback, and we will try to provide you
 
 #### How to cite
 
-xxxx to be completed
+If using HERMES_Δ for research or publication, please cite appropriately once
+citation details (paper/DOI) are available. (Paper in progress)
 
 #### Acknowledgements
 HERMES_Δ was developed as part of the [high-Resolution air Emissions Systems to suPport modellIng and monitoRing Efforts (RESPIRE) national project](https://respire.bsc.es/). 
