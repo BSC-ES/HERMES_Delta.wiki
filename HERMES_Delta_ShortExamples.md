@@ -22,9 +22,9 @@ This section of the wiki describes how to execute HERMES_Δ using a reproducible
 
 This benchmark aims to test and validate the main functionalities of the HERMES_Δ software.
 
-The scenario reproduces the generation of **SNAP03 emissions** over the **Iberian Peninsula**, at a spatial resolution of **0.1° × 0.1°**, for **January 1, 2023**.
+The scenario reproduces the generation of hourly **SNAP03 emissions** over the **Iberian Peninsula**, at a spatial resolution of **0.1° × 0.1°**, for **January 1, 2023**.
 
-The benchmark uses the following officially reported emission inventories as input:
+The benchmark uses the following emission inventory files as input:
 
 - `seie_emis_snap03_ccaa_year2023_edition2025.csv`
 - `lps_prtr_emis_snap03_ps_year2023_edition2025.csv`
