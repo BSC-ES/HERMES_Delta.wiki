@@ -9,6 +9,8 @@ HERMES_Δ is an open-access and Python-based modelling tool intended for the pre
 The system combines the officially reported emission data with a large collection of detailed spatio-temporal proxies and speciation profiles to adapt them to the input modelling requirements. 
 HERMES_Δ gives the possibility to prepare emission inputs for multiple user-defined grids and chemical mechanisms, as well as a variety of mesoscale air quality and GHG modelling systems. 
 
+![HERMES_Delta](HERMES_Delta.png)
+
 #### Availability
 
 HERMES_Δ is licensed under the **GNU General Public License (GPL) version 3**.
