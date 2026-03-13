@@ -1,6 +1,9 @@
 ---
 title: 'HERMES_Δ Wiki '
 ---
+
+**Official software release:** https://doi.org/10.82201/5DVMYR
+
 The High-Elective Resolution Modelling Emission System version Delta (HERMES_Δ) is a Python-based, open source, parallel and stand-alone emission processing tool to make officially reported inventories fit for air quality and greenhouse gases modelling needs.
 
 #### Description
@@ -23,8 +26,14 @@ We will be happy if you provide us with feedback, and we will try to provide you
 
 #### How to cite
 
-If using HERMES_Δ for research or publication, please cite appropriately once
-citation details (paper/DOI) are available. (Paper in progress)
+If you use **HERMES_Δ** in your research, please cite the software release:
+
+Tena, C. (2026).  
+**HERMES_Δ v1 – High-Elective Resolution Modelling Emission System – Delta.**  
+Barcelona Supercomputing Center (BSC).  
+https://doi.org/10.82201/5DVMYR
+
+A scientific paper describing the system and benchmarking results is currently in preparation and should also be cited once available.
 
 #### Acknowledgements
 HERMES_Δ was developed as part of the [high-Resolution air Emissions Systems to suPport modellIng and monitoRing Efforts (RESPIRE) national project](https://respire.bsc.es/). 
@@ -32,14 +41,21 @@ The project is part of the Recovery, Transformation and Resilience Plan (Plan de
 
 ![RESPIRE logos](LogosRESPIRE.png)
 
+#### Resources
+
+* Software DOI: https://doi.org/10.82201/5DVMYR  
+* Source code: https://github.com/BSC-ES/HERMES_Delta  
+* Documentation: https://github.com/BSC-ES/HERMES_Delta/wiki
+* Benchmark data: https://dataverse.bsc.es/dataset.xhtml?persistentId=perma:BSC/3ST00L
+
 #### Contact persons
 
 Code developed by [Barcelona Supercomputing Centre](https://www.bsc.es/) (BSC-CNS).
 
 * [carles.tena@bsc.es](https://www.bsc.es/tena-carles) 
 * [marc.guevara@bsc.es](https://www.bsc.es/guevara-marc)
-* [paula.camps@bsc.es](https://www.bsc.es/camps-pla-paula)
 * [johanna.gehlen@bsc.es](https://www.bsc.es/gehlen-johanna)
+* [luca.rizza@bsc.es](https://www.bsc.es/es/rizza-luca)
 
 #### [How to install](HERMES_Delta_Installation_Makefile)
 
