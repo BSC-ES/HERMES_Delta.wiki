@@ -1,4 +1,4 @@
-# 'HERMES_Δ Wiki '
+# HERMES_Δ Wiki
 
 **Official software release:** https://doi.org/10.82201/5DVMYR
 
