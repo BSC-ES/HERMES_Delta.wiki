@@ -1,5 +1,5 @@
 
-### [HERMESv3_Δ](home)
+### [HERMES_Δ](home)
 
 - [How to install](HERMES_Delta_Installation_Makefile)
 - [How to configure](HERMES_Delta_HowToConfigure)
