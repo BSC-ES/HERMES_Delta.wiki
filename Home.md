@@ -27,7 +27,10 @@ We will be happy if you provide us with feedback, and we will try to provide you
 If you use **HERMES_Δ** in your research, please cite the software release:
 
 ```
-Tena, C., Gehlen, J., Rizza, L., & Guevara, M. (2026). HERMES_Δ: High-Elective Resolution Modelling Emission System – Delta (Version 1.0.1) [Computer software]. https://doi.org/10.82201/5DVMYR
+Tena Medina, C., Gehlen, J., Rizza, L.& Guevara, M. (2026). 
+HERMES_Δ: High-Elective Resolution Modelling Emission System – Delta (Version v1.0.1) 
+[Computer software]. Zenodo. 
+https://doi.org/10.5281/zenodo.21393948
 ```
 
 A scientific paper describing the system and benchmarking results is currently in preparation and should also be cited once available.
