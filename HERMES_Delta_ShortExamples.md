@@ -48,14 +48,14 @@ That page also describes how to verify the installation by querying the HERMES_Î
 
 ### Download benchmark
 
-The benchmark dataset is distributed through the **BSC Dataverse** repository:
+The benchmark dataset is distributed through the **Zenodo** repository:
 
-- https://dataverse.bsc.es/dataset.xhtml?persistentId=perma:BSC/3ST00L
+- <https://doi.org/10.5281/zenodo.21471814>
 
 To download the benchmark dataset:
 
 1. Open the link above.
-2. Download the compressed benchmark file (ZIP).
+2. Download the compressed benchmark file.
 3. Extract its contents to a working directory, for example:
 
 > **Note:** Keep the benchmark directory in a stable location. Running the benchmark only requires updating four paths in the configuration file.
