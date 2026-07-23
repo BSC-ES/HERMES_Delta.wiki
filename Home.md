@@ -1,6 +1,6 @@
 # HERMES_Δ Wiki
 
-**Official software release:** https://doi.org/10.82201/5DVMYR
+**Official software release:** https://doi.org/10.5281/zenodo.21393948
 
 The High-Elective Resolution Modelling Emission System version Delta (HERMES_Δ) is a Python-based, open source, parallel and stand-alone emission processing tool to make officially reported inventories fit for air quality and greenhouse gases modelling needs.
 
@@ -27,13 +27,20 @@ We will be happy if you provide us with feedback, and we will try to provide you
 If you use **HERMES_Δ** in your research, please cite the software release:
 
 ```
-Tena Medina, C., Gehlen, J., Rizza, L.& Guevara, M. (2026). 
+Tena Medina, C., Gehlen, J., Rizza, L., & Guevara, M. (2026). 
 HERMES_Δ: High-Elective Resolution Modelling Emission System – Delta (Version v1.0.1) 
 [Computer software]. Zenodo. 
 https://doi.org/10.5281/zenodo.21393948
 ```
 
-A scientific paper describing the system and benchmarking results is currently in preparation and should also be cited once available.
+and the following scientific paper:
+
+```
+Guevara, M., Tena, C., Camps, P., Oliveira, K., Gehlen, J., Albarracin, A., Castesana, P., Collado, O., Herrero, L., Legarreta, O., Lombardich, I., Piñero-Megías, C., Rizza, L., Slater, J., Viñas, A., Macchia, F., Montane, G., Jorba, O., and Pérez García-Pando, C. (2026)
+HERMES_Δ v1.0.1: an open-source emission processor for translating official air pollutant and greenhouse gas inventories into model-ready emissions,
+EGUsphere [preprint],
+https://doi.org/10.5194/egusphere-2026-4146, 2026.
+```
 
 #### Acknowledgements
 HERMES_Δ was developed as part of the [high-Resolution air Emissions Systems to suPport modellIng and monitoRing Efforts (RESPIRE) national project](https://respire.bsc.es/). 
@@ -43,7 +50,8 @@ The project is part of the Recovery, Transformation and Resilience Plan (Plan de
 
 #### Resources
 
-* Software DOI: https://doi.org/10.5281/zenodo.21393948
+* Software DOI: https://doi.org/10.5281/zenodo.21393948  
+* Scientific paper DOI: https://doi.org/10.5194/egusphere-2026-4146
 * Source code: https://github.com/BSC-ES/HERMES_Delta  
 * Documentation: https://github.com/BSC-ES/HERMES_Delta/wiki
 * Benchmark data: https://doi.org/10.5281/zenodo.21471814
@@ -54,8 +62,8 @@ Code developed by [Barcelona Supercomputing Centre](https://www.bsc.es/) (BSC-CN
 
 * [carles.tena@bsc.es](https://www.bsc.es/tena-carles) 
 * [marc.guevara@bsc.es](https://www.bsc.es/guevara-marc)
+* [paula.camps@bsc.es](https://www.bsc.es/camps-pla-paula)
 * [johanna.gehlen@bsc.es](https://www.bsc.es/gehlen-johanna)
-* [luca.rizza@bsc.es](https://www.bsc.es/es/rizza-luca)
 
 #### [How to install](HERMES_Delta_Installation_Makefile)
 
