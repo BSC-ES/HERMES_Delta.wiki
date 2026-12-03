@@ -66,15 +66,15 @@ Each parameter is described below along with its expected data type, whether it 
 | `output_name`                                                   | Name of the output file. `<YYYYMMDD>` will be replaced by the current date.                                                                          | str       | :white_check_mark: |                                         |              |
 | `start_date`                                                    | Start date of the simulation. Format: `YYYY/MM/DD HH:MM:SS`                                                                                          | str       | :white_check_mark: |                                         |              |
 | `end_date`                                                      | End date of the simulation. Format: `YYYY/MM/DD HH:MM:SS`. If not specified, it will default to the same value as `start_date`.                      | str       | :x:                |                                         | `start_date` |
-| `output_timestep_type`                                          | Output time resolution (NOT IMPLEMENTED YET).                                                                                                        | str       | :white_check_mark: | `hourly`;`daily`;<br>`monthly`;`yearly` |              |
+| `output_timestep_type`                                          | Output time resolution. Only hourly is supported; non-hourly values raise `NotImplementedError` during configuration.                                | str       | :white_check_mark: | `hourly`                                |              |
 | `output_timestep_num`                                           | Number of timesteps per file.                                                                                                                        | int       | :white_check_mark: |                                         |              |
-| `output_timestep_freq`                                          | Frequency of output file splitting (NOT IMPLEMENTED YET).                                                                                            | int       | :white_check_mark: |                                         |              |
+| `output_timestep_freq`                                          | Interval (in time steps) between consecutive outputs.                                                                                                | int       | :white_check_mark: |                                         |              |
 | `first_time`                                                    | Whether this is the first execution. If `True`, it will create auxiliaries only.                                                                     | bool      | :x:                | `True`;`False`                          | `False`      |
 | `erase_auxiliary_files`                                         | If `True`, it will remove auxiliary files created in previous runs.                                                                                  | bool      | :x:                | `True`;`False`                          | `False`      |
 | `compression_level`                                             | Compression level of the NetCDF output. From 0 (no compression) to 9 (maximum compression).                                                          | int       | :x:                | `0` to `9`                              | `0`          |
 | `only_horizontal`                                               | If `True`, only horizontal distribution is performed. This disables vertical and temporal distribution.                                              | bool      | :x:                | `True`;`False`                          | `False`      |
 | `holidays`                                                      | Whether to treat NUTS2 holidays as Sundays during temporal allocation.                                                                               | bool      | :x:                | `True`;`False`                          | `False`      |
-| `consistency_SEI`                                               | Whether to apply a consistency scaling factor if SEIE emissions are lower than LPS/PRTR emissions.                                                   | bool      | :x:                | `True`;`False`                          | `True`       |
+| `consistency_SEI`                                               | If `True`, scale PRTR to reconcile with SEIE while preserving LPS. If LPS alone exceeds SEIE, PRTR is set to zero and a warning is reported.          | bool      | :x:                | `True`;`False`                          | `True`       |
 | `daily_consistency`                                             | Whether the number of days in the daily profiles must match the number of days in the target year (365 or 366).                                      | bool      | :x:                | `True`;`False`                          | `True`       |
 | `serial_write`                                                  | Whether to write output files in serial mode. Increases memory usage but speeds up the writing process.                                              | bool      | :x:                | `True`;`False`                          | `True`       |
 | [:page_facing_up:](HERMES_Delta_InputFiles) `output_attributes` | Path to the file containing global NetCDF attributes to apply to the output. [Format specifications here](HERMES_Delta_InputFiles#global-attributes) | str       | :x:                |                                         |              |
@@ -252,11 +252,13 @@ Each row in the `SEIE` file will use the proxy specified in its `spatial_proxy` 
 The following example shows how a `SEIE` CSV entry would select a specific spatial proxy:
 
 ```csv
-SNAP_activity,NUTS2_code,CONS,is_point_source,spatial_proxy,proxy_code,...
-070101,ES51,True,False,shapefile_line_A,road_urban,...
-070102,ES21,True,False,shapefile_line_B,road_interurban,...
-060504,ES11,True,False,shapefile_polygon_gas,natural_gas,...
+SNAP_activity,NUTS2_code,CONS,spatial_proxy,proxy_code,...
+070101,ES51,True,shapefile_line_A,road_urban,...
+070102,ES21,True,shapefile_line_B,road_interurban,...
+060504,ES11,True,shapefile_polygon_gas,natural_gas,...
 ```
+
+`CONS=True` enables the activity-region pair for both SEIE and matching point-source records. The legacy `is_point_source` column is not required and is ignored if present.
 
 In this case, the record will use the geometry from the proxy named `shapefile_line_A`, and filter only those geometries with `proxy_code = road_urban`.
 

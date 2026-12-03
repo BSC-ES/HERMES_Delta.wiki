@@ -74,7 +74,6 @@ The file must contain at least one pollutant column with annual values, and can 
 | `GNFR`             | str     | Emission sector in GNFR nomenclature                                                                                                                                                                                                                               | :x:                |
 | `NFR`              | str     | Emission subsector in NFR nomenclature                                                                                                                                                                                                                             | :x:                |
 | `NFR_description`  | str     | Description of the emission subsector (NFR nomenclature)                                                                                                                                                                                                           | :x:                |
-| `is_point_source`  | bool    | Whether this record includes a point source listed in the [Point Sources File](#point-sources-file) or not (`True` or `False` / `1` or `0`)                                                                                                                        | :white_check_mark: |
 | `NUTS2`            | str     | Region name                                                                                                                                                                                                                                                        | :x:                |
 | `NUTS2_code`       | str     | Region code in [NUTS2](https://en.wikipedia.org/wiki/NUTS_statistical_regions_of_Spain) format                                                                                                                                                                     | :white_check_mark: |
 | `CONS`             | bool    | Whether emissions are considered or not (`True` or `False` / `1` or `0`)                                                                                                                                                                                           | :white_check_mark: |
@@ -97,6 +96,8 @@ The file must contain at least one pollutant column with annual values, and can 
 > - Geometry type is inferred from proxy key name: `shapefile_point_*`, `shapefile_line_*`, etc.
 > - You can define as many specific proxies as needed, per sector or activity.
 
+`CONS=True` enables the SEIE activity-region pair. Point-source records are selected only when their `SNAP_activity` and `NUTS2_code` match an enabled SEIE pair. The `is_point_source` column is no longer required; if present in older files, it is ignored.
+
 ### Point Sources File
 
 **Format:** CSV\
@@ -109,7 +110,7 @@ Each row represents an individual emission source, including its location, plume
 
 | Column Name         | Type    | Description                                                                                                                                                                                                                                                        | Required           |
 |---------------------|---------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|
-| `Code`              | str     | Unique identifier of the point source                                                                                                                                                                                                                              | :white_check_mark: |
+| `Code`              | str     | Unique identifier in `LPS-<ID>` or `PRTR-<ID>` format. The ID must be nonempty and contain no whitespace.                                                                                                                                                          | :white_check_mark: |
 | `Name`              | str     | Name of the large point source                                                                                                                                                                                                                                     | :x:                |
 | `Latitude`          | float64 | Latitude of the emission point in WGS84                                                                                                                                                                                                                            | :white_check_mark: |
 | `Longitude`         | float64 | Longitude of the emission point in WGS84                                                                                                                                                                                                                           | :white_check_mark: |
@@ -135,9 +136,8 @@ Each row represents an individual emission source, including its location, plume
 >
 > - The pollutant columns correspond to the list defined in the [sector configuration YAML file](#sector-configuration).
 > - Location must be expressed in decimal degrees (WGS84).
-> - If both point source and SEIE records are provided, emissions may be aggregated according to the `consistency_SEI` parameter in the [INI configuration file](https://earth.bsc.es/gitlab/nextgeneu/internal/HERMES_Delta/-/wikis/HERMESv3_Delta_UserGuide#configuration-file-ini):
->   - If `consistency_SEI` is `True`: HERMES applies a consistency scaling factor when LPS/PRTR emissions are higher than SEIE emissions, ensuring that the total LPS/PRTR emissions match the SEIE emissions.
->   - If `consistency_SEI` is `False`: No consistency scaling factor is applied.
+> - If both point-source and SEIE records are provided, reconciliation is performed for matching enabled activity-region pairs. When `consistency_SEI=True`, LPS emissions are preserved and only PRTR emissions are scaled to fit the SEIE total. If LPS alone exceeds SEIE, PRTR is set to zero and a warning is reported. When `consistency_SEI=False`, point-source emissions are not scaled. If no eligible point-source record matches a pair, its SEIE emissions remain regional.
+> - Point sources whose effective height (`height * plume_rise_factor`) is below zero, undefined, or at/above the domain top are excluded with a warning. Their emissions are omitted, not redistributed.
 
 ### Hourly Profiles
 
