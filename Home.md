@@ -2,7 +2,7 @@
 
 [![Software DOI](https://img.shields.io/badge/Software_DOI-10.5281%2Fzenodo.21393947-blue)](https://doi.org/10.5281/zenodo.21393947)
 [![Publication DOI](https://img.shields.io/badge/Publication_DOI-10.5194%2Fegusphere--2026--4146-blue)](https://doi.org/10.5194/egusphere-2026-4146)
-[![Latest release](https://img.shields.io/badge/Latest_release-v1.0.11-brightgreen)](https://github.com/BSC-ES/HERMES_Delta/releases/tag/v1.0.11)
+[![Latest release](https://img.shields.io/badge/Latest_release-v1.0.12-brightgreen)](https://github.com/BSC-ES/HERMES_Delta/releases/tag/v1.0.12)
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0.html)
 
 The High-Elective Resolution Modelling Emission System version Delta (HERMES_Δ) is a Python-based, open source, parallel and stand-alone emission processing tool to make officially reported inventories fit for air quality and greenhouse gases modelling needs.
@@ -45,9 +45,8 @@ EGUsphere [preprint],
 https://doi.org/10.5194/egusphere-2026-4146, 2026.
 ```
 
-HERMES_Δ uses the NetCDF for Earth Science (NES) library. Please acknowledge NES
-when your work relies on its functionality. The badges link to the NES project,
-its current PyPI release and its license.
+HERMES_Δ uses NES version 1.3.11, pinned in `hermes_d/sources/NES`.
+Please acknowledge NES when your work relies on its functionality.
 
 ## Acknowledgements
 
@@ -58,12 +57,7 @@ The project is part of the Recovery, Transformation and Resilience Plan (Plan de
 
 ## Resources
 
-* NES: <https://github.com/BSC-ES/NES> (Apache-2.0)
-
-  [![Software DOI](https://img.shields.io/badge/Software_DOI-10.5281%2Fzenodo.24716144-blue)](https://doi.org/10.5281/zenodo.24716144)
-  [![Latest release](https://img.shields.io/github/v/release/BSC-ES/NES?label=Latest%20release)](https://github.com/BSC-ES/NES/releases)
-  [![PyPI version](https://img.shields.io/pypi/v/nes)](https://pypi.org/project/NES/)
-  [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
+* NES 1.3.11: <https://github.com/BSC-ES/NES> (Apache-2.0); Concept DOI: <https://doi.org/10.5281/zenodo.24716144>
 * Source code: <https://github.com/BSC-ES/HERMES_Delta>
 * Documentation: <https://github.com/BSC-ES/HERMES_Delta/wiki>
 * Benchmark data: <https://doi.org/10.5281/zenodo.21471814>
